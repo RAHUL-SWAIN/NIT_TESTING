@@ -1,0 +1,40 @@
+package Sele;
+
+
+import java.util.*;
+
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Launch  {	
+	
+	public void keka() { 
+		String name ="rahul is a good boy";
+		
+		String repl = name.replaceAll(" ", " ").trim();
+		
+		String[] words = repl.split(" ");
+		
+		for(String word:words) {
+			System.out.println(word.substring(0, 1).toUpperCase()+
+					           word.substring(1, name.length())
+					);
+		}
+		
+		 
+	}
+	
+	public static void main(String[] args) throws InterruptedException  {
+      Launch obj = new Launch();
+      
+      obj.keka();
+        
+     
+      
+		
+				
+		
+		
+
+	}
+
+}

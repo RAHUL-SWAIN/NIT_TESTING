@@ -1,0 +1,39 @@
+package Sele;
+
+
+import java.util.*;
+
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Launch  {	
+	
+	public void keka() { 
+		Scanner sc = new Scanner(System.in);		
+		System.out.println("Provide a name ");		
+		int sent = sc.nextInt();
+		
+		int rev = 0;
+		
+		while(sent!=0) {
+			rev = rev*10 + sent%10;
+			sent = sent/10;
+		}
+		System.out.println(rev);
+		 
+	}
+	
+	public static void main(String[] args) throws InterruptedException  {
+      Launch obj = new Launch();
+      
+      obj.keka();
+        
+     
+      
+		
+				
+		
+		
+
+	}
+
+}

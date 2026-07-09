@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Re-Testing2">
+    <classes>
+      <class name="com.naresh.scripts.Sadbasics_Exp2"/>
+      <class name="com.naresh.scripts.Sadbasic_Exp1"/>
+      <class name="com.naresh.scripts.Sadbasics_Exp6"/>
+      <class name="com.naresh.scripts.Sadbasics_Exp5"/>
+      <class name="com.naresh.scripts.Sadbasics_Exp4"/>
+      <class name="com.naresh.scripts.Sadbasics_Exp3"/>
+      <class name="com.naresh.scripts.Sadbasics_Exp8"/>
+      <class name="com.naresh.scripts.Sadbasics_Exp7"/>
+    </classes>
+  </test> <!-- Re-Testing2 -->
+</suite> <!-- Suite -->

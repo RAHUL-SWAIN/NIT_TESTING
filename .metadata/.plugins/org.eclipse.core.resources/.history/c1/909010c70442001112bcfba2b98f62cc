@@ -1,0 +1,44 @@
+package Sele;
+
+
+import java.io.*;
+import java.util.*;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+ class Asd{
+	
+	public void k() {
+		System.out.println("selenium");
+	}
+}
+ 
+ class Asdf extends Asd{
+	public void l() {
+		System.out.println("java");
+	} 
+ }
+
+public class Launch  {	
+	
+				
+	
+	public static void main(String[] args) throws InterruptedException, IOException  {
+      Asdf obj = new Asdf();
+      
+      obj.l();
+      //obj.LaunchAUT();
+      //obj.Veri();
+        
+     
+      
+		
+				
+		
+		
+
+	}
+
+}

@@ -1,0 +1,18 @@
+package New;
+
+public class First {	
+	
+	public void Asd() {
+		int[] a = {3,5,7,8,2,9,10};
+		System.out.println(a);
+	}
+	public static void main(String[] args) {
+		
+		First obj = new First();
+		
+		obj.Asd();
+		
+	
+	}
+}
+

@@ -1,0 +1,52 @@
+package Sele;
+
+
+import java.io.*;
+import java.util.*;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Launch  {	
+	//WebDriver driver;
+	public void LaunchAUT() throws InterruptedException, IOException {
+		String Sen = "java is a programming language java";
+		
+		int count =0;
+		
+		for(int i=0;i<Sen.length();i++) {
+			if(Sen.charAt(i)=='a') {
+				count++;
+			}
+		}
+		
+		System.out.println(count);
+				
+	}
+//	public void Veri() {
+//		driver.findElement(By.id("username")).sendKeys("asd@gmail.com");
+//		
+//		driver.findElement(By.id("password")).sendKeys("asdwew");
+//		
+//		driver.findElement(By.id("Login")).click();
+//		
+//		
+//	}
+	
+	public static void main(String[] args) throws InterruptedException, IOException  {
+      Launch obj = new Launch();
+      
+      obj.LaunchAUT();
+      //obj.Veri();
+        
+     
+      
+		
+				
+		
+		
+
+	}
+
+}

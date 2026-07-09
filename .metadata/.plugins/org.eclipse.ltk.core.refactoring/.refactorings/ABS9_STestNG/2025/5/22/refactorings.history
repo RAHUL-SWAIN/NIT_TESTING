@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.naresh.scripts.NewTest&apos; to &apos;Sadbasics_Exp4&apos;&#x0D;&#x0A;- Original project: &apos;ABS9_STestNG&apos;&#x0D;&#x0A;- Original element: &apos;com.naresh.scripts.NewTest&apos;&#x0D;&#x0A;- Renamed element: &apos;com.naresh.scripts.Sadbasics_Exp4&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;NewTest&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/test\/java=/optional=/true=/=/maven.pomderived=/true=/=/test=/true=/&lt;com.naresh.scripts{NewTest.java[NewTest" matchStrategy="1" name="Sadbasics_Exp4" qualified="false" references="true" similarDeclarations="false" stamp="1748691871542" textual="false" version="1.0"/>
+</session>

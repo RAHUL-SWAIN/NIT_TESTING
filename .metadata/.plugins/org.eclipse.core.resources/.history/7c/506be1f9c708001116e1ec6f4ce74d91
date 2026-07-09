@@ -1,0 +1,29 @@
+package New;
+
+abstract class Section{
+	 	public abstract void keka();
+	 	public abstract void keka_2();
+}
+
+class flow extends Section {
+	public void keka() {
+		System.out.println("kEKA");
+	}
+	public void keka_2() {
+		System.out.println("KEKA _2");
+	}
+		
+}
+
+public class First {	
+	
+	
+	public static void main(String[] args) {
+		
+		Third obj = new Third();
+		
+		
+	
+	}
+}
+

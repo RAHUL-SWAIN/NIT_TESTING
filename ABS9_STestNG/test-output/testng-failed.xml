@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Testcross(failed)">
+    <parameter name="browsers" value="chrome"/>
+    <classes>
+      <class name="naresh.com.scripts.Cross_Browsing">
+        <methods>
+          <include name="Cross"/>
+          <include name="Senddata"/>
+        </methods>
+      </class> <!-- naresh.com.scripts.Cross_Browsing -->
+    </classes>
+  </test> <!-- Testcross(failed) -->
+</suite> <!-- Failed suite [Suite] -->

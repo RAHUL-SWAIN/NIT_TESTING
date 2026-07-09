@@ -1,0 +1,43 @@
+package New;
+
+public class First {
+	public void Abc() {
+		int a = 26;
+		int b = 12;
+		int c = a+b;
+		System.out.println("The addition Value = "+ c);
+		System.out.println("The Substraction Value = "+ a*b);
+		System.out.println("The Multiplication value is = "+ a%b);
+		System.out.println("The devide value is = "+ a/b);
+	}
+	public void Abc_1() {
+		String a = "Hello";
+		String b = " Rahul";
+		System.out.println(a+b);
+	}
+
+	public void Abc_2() {
+		int a = 10;
+		int b = 2;
+		System.out.println(a/b + " Per " + a%b );
+	}
+	public void Abc_3(int a, int b) {
+		
+		System.out.println("The value is =" + (a+b));
+	}
+	
+	public static void Abc_4() {
+		System.out.println("Hello everyone");
+	}
+	public static void main(String[] args) {
+		First obj = new First();
+		
+		//obj.Abc();
+		//obj.Abc_1();
+		//obj.Abc_2();
+		obj.Abc_3(12, 14);
+		First.Abc_4();
+	}
+
+}
+

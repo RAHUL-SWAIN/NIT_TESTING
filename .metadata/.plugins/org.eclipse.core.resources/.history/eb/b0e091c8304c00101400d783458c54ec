@@ -1,0 +1,9 @@
+package com.naresh.api;
+
+public class DUMMY_API_GET {
+
+	@Test
+	public void Get_Method() {
+		
+	}
+}

@@ -1,0 +1,46 @@
+package Sele;
+
+
+import java.util.*;
+
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Launch  {	
+	
+	public void keka() { 
+		Scanner sc = new Scanner(System.in);		
+		System.out.println("Provide a name ");		
+		String sent = sc.nextLine();
+		
+		String[] words = sent.split("\\s");
+		 
+		String fi_w = words[0];
+		String sec_w = words[1];
+		String thi_w = words[2];
+		
+		
+		String exp_sc = new StringBuilder(sec_w).reverse().toString();
+		
+		String expthird = new StringBuilder(thi_w).reverse().toString();
+		
+		System.out.println(fi_w);
+		System.out.println(exp_sc);
+		System.out.println(expthird);
+		 
+	}
+	
+	public static void main(String[] args) throws InterruptedException  {
+      Launch obj = new Launch();
+      
+      obj.keka();
+        
+     
+      
+		
+				
+		
+		
+
+	}
+
+}

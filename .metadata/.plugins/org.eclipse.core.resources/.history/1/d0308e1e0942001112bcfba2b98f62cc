@@ -1,0 +1,46 @@
+package Sele;
+
+
+import java.io.*;
+import java.util.*;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+ class Asd{
+	Asd(){
+		System.out.println("This is a Asd Parent Class");
+	}
+}
+ 
+ class Asdf extends Asd{
+	 Asdf(){
+		 super();
+		 System.out.println("This is Child class");
+	 }
+ }
+
+public class Launch  {	
+	
+				
+	
+	public static void main(String[] args) throws InterruptedException, IOException  {
+      Asdf obj = new Asdf();
+      
+//      obj.l();
+//      obj.k();
+     
+      //obj.LaunchAUT();
+      //obj.Veri();
+        
+     
+      
+		
+				
+		
+		
+
+	}
+
+}

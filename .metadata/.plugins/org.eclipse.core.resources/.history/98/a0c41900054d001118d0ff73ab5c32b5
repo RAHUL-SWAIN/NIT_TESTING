@@ -1,0 +1,76 @@
+package Sele;
+
+
+import java.io.*;
+import java.util.*;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.io.FileHandler;
+import org.openqa.selenium.support.ui.Select;
+
+public class Launch  {
+ 
+	WebDriver driver;
+	String url = "https://www.nopcommerce.com/en/demo";
+	public void LaunchAUT() throws InterruptedException {
+		driver = new ChromeDriver();
+		driver.get(url);
+		Thread.sleep(2000);		
+		driver.manage().window().maximize();		
+		}
+	
+	public void frame() throws InterruptedException {
+		String P_win = driver.getWindowHandle();
+		driver.findElement(By.xpath("//span[text()='Admin area']")).click();
+		
+	   Set <String> c_wind = driver.getWindowHandles();
+	   
+	   for(String handle: c_wind) {
+		   if(!handle.equalsIgnoreCase(P_win)) {
+			   driver.switchTo().window(handle);
+			   
+			   driver.findElement(By.cssSelector("#Email")).clear();
+			   Thread.sleep(2000);
+			   
+			   driver.findElement(By.cssSelector("#Email")).sendKeys("admin@yourstore.com");
+			   Thread.sleep(2000);
+			   
+			   driver.findElement(By.cssSelector("input[type='text']")).clear();
+			   Thread.sleep(2000);
+			   
+			   driver.findElement(By.cssSelector("input[type='text']")).sendKeys("admin");
+			   Thread.sleep(2000);
+			   
+			   driver.findElement(By.cssSelector("input[type='checkbox']")).click();
+			   Thread.sleep(2000);
+			   
+			   driver.findElement(By.xpath("//button[text()='Log in']")).click();
+			   Thread.sleep(2000);
+			   
+			   driver.close();
+			   
+		   }
+	   }
+	   
+	}
+			
+	
+	
+	public static void main(String[] args) throws InterruptedException, IOException  {
+		Launch obj = new Launch();
+		
+     obj.LaunchAUT();
+     obj.frame();
+     
+	
+
+	}
+
+}
